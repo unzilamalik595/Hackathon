@@ -10,7 +10,7 @@
 
 
 body {
-    background-color: #11da5748;
+    background-color:white;
 }
 
 /*------------------------------------------------------ Navbar */
@@ -367,7 +367,7 @@ body {
 
 .categories {
     padding: 80px 8%;
-    background: white;
+    background: #2e9b4f49;
 }
 
  .section-heading {
@@ -492,7 +492,7 @@ body {
 
 .service-section {
     padding: 100px 8%;
-    background: linear-gradient(135deg, #f3f8f4, #ffffff);
+    background:white;
     overflow: hidden;
 }
 
@@ -747,7 +747,7 @@ body {
 .providers {
     width: 100%;
     padding: 50px 20px;
-    background-color: white;
+    background-color: #2e9b4f49;
     font-family: Arial, Helvetica, sans-serif;
     box-sizing: border-box;
 }
